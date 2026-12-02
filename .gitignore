@@ -1,0 +1,5 @@
+input/
+.clang-format
+*.out
+*.bin
+Makefile
