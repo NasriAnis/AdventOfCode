@@ -2,4 +2,5 @@ input/
 .clang-format
 *.out
 *.bin
+*.back
 Makefile
